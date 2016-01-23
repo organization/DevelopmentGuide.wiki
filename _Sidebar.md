@@ -14,7 +14,6 @@
       * 메소드 오버로딩
       * Reflection
  * 싱글/멀티톤
- * 
 * [PocketMine 개발](https://github.com/organization/DevelopmentGuide/wiki/PocketMine)
  * 개발환경 갖추기
    * Windows
