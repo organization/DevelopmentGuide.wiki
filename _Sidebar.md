@@ -1,4 +1,4 @@
-* [PHP로 시작하기](https://github.com/organization/DevelopmentGuide/wiki/PHP?)
+* [PHP로 시작하기](https://github.com/organization/DevelopmentGuide/wiki/PHP로_시작하기)
  * 변수
  * 자료형
  * 배열
@@ -14,7 +14,7 @@
       * 메소드 오버로딩
       * 리플렉션(Reflection)
  * 싱글/멀티톤
-* [PocketMine 개발](https://github.com/organization/DevelopmentGuide/wiki/PocketMineplugin_Development)
+* [PocketMine 개발](https://github.com/organization/DevelopmentGuide/wiki/PocketMineplugin_개발)
  * 개발환경 갖추기
    * Windows
     * Linux
