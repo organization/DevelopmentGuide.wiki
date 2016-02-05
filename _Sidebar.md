@@ -4,7 +4,7 @@
  * 배열
  * 함수
    * 가변변수를 받는 함수
-    * 함수사전
+    * 유용한 함수들
  * 주석
  * 객체지향
    * 클래스
@@ -12,9 +12,9 @@
      * 추상클래스
       * 참조
       * 메소드 오버로딩
-      * Reflection
+      * 리플렉션(Reflection)
  * 싱글/멀티톤
-* [PocketMine 개발](https://github.com/organization/DevelopmentGuide/wiki/PocketMine)
+* [PocketMine 개발](https://github.com/organization/DevelopmentGuide/wiki/PocketMineplugin_Development)
  * 개발환경 갖추기
    * Windows
     * Linux
