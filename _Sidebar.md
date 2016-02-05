@@ -1,4 +1,4 @@
-* [PHP로 시작하기](https://github.com/organization/DevelopmentGuide/wiki/PHP로_시작하기)
+* [PHP로 시작하기](https://github.com/organization/DevelopmentGuide/wiki/PHP로 시작하기)
  * [변수](https://github.com/organization/DevelopmentGuide/wiki/변수)
  * [자료형](https://github.com/organization/DevelopmentGuide/wiki/자료형)
  * [배열](https://github.com/organization/DevelopmentGuide/wiki/배열)
@@ -13,7 +13,7 @@
       * [참조](https://github.com/organization/DevelopmentGuide/wiki/참조)
       * [메소드 오버로딩](https://github.com/organization/DevelopmentGuide/wiki/메소드 오버로딩)
       * [리플렉션](https://github.com/organization/DevelopmentGuide/wiki/리플렉션)
- * 싱글/멀티톤
+ * [싱글/멀티톤](https://github.com/organization/DevelopmentGuide/wiki/싱글/멀티톤)
 * [PocketMine 개발](https://github.com/organization/DevelopmentGuide/wiki/PocketMine plugin 개발)
  * [개발환경 갖추기](https://github.com/organization/DevelopmentGuide/wiki/개발환경 갖추기)
    * [Windows](https://github.com/organization/DevelopmentGuide/wiki/Windows)
