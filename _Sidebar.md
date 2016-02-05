@@ -1,6 +1,5 @@
 * [PHP로 시작하기](https://github.com/organization/DevelopmentGuide/wiki/PHP로 시작하기)
- * [변수](https://github.com/organization/DevelopmentGuide/wiki/변수)
- * [자료형](https://github.com/organization/DevelopmentGuide/wiki/자료형)
+ * [변수](https://github.com/organization/DevelopmentGuide/wiki/변수 자료형)
  * [배열](https://github.com/organization/DevelopmentGuide/wiki/배열)
  * [함수](https://github.com/organization/DevelopmentGuide/wiki/함수)
    * [가변변수를 받는 함수](https://github.com/organization/DevelopmentGuide/wiki/가변변수를 받는 함수)
