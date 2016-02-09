@@ -57,6 +57,3 @@
  
  여러분들이 제가 작업하고 있는 여러 플러그인 개발
  프로젝트에, 참여해서 개발을 도우실 수도 있죠...!
-
-
-다음 [변수-자료형](https://github.com/organization/DevelopmentGuide/wiki/변수%20-%20자료형)
