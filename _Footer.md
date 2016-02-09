@@ -1,4 +1,4 @@
-# 목차
+## Index
 * [PHP로 시작하기](https://github.com/organization/DevelopmentGuide/wiki/PHP로 시작하기)
  * [변수 - 자료형](https://github.com/organization/DevelopmentGuide/wiki/변수 - 자료형)
  * [배열](https://github.com/organization/DevelopmentGuide/wiki/배열)
